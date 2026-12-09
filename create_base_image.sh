@@ -70,8 +70,8 @@ bdrmnt=$(buildah mount "$bdr")
 
 # copy build artifacts
 cp    "$bdrmnt"/build/usr/local/bin/curl     "$ctrmnt"/usr/bin/curl
-cp -r "$bdrmnt"/build/usr/local/include/curl "$ctrmnt"/usr/include/curl
-cp -r "$bdrmnt"/build/usr/local/lib/*        "$ctrmnt"/usr/lib/.
+cp -R "$bdrmnt"/build/usr/local/include/curl "$ctrmnt"/usr/include/curl
+cp -R "$bdrmnt"/build/usr/local/lib/*        "$ctrmnt"/usr/lib/.
 
 # link
 buildah run "$ctr" rm /usr/lib/libcurl.so.4 /usr/lib/libcurl.so
