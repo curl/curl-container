@@ -5,7 +5,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Unreleased
+
+## [8.25.] - 2026-12-09
 ### Changed
+- bump to curl 8.24.0
+- bump to alpine 3.25.0
 - use OCI image labels: add title, version, revision, created, authors, vendor,
   url, documentation and base.name/base.digest; set licenses to `curl AND MIT`;
   drop the non-standard `maintainer`, `name`, `version` and `docker.cmd` labels
